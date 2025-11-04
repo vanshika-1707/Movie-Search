@@ -1,0 +1,22 @@
+.favorite-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 70vh;
+  text-align: center;
+  padding: 20px;
+  background-color: var(--card-bg);
+  color: var(--text-color);
+}
+
+.favorite-empty h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #00bcd4;
+}
+
+.favorite-empty p {
+  font-size: 1.1rem;
+  color: #cccccc;
+}

@@ -1,0 +1,65 @@
+.movie-card {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border-radius: 12px;
+  padding: 0.8rem;
+  margin: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+
+.movie-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 10px #00e5ff;
+}
+
+.movie-card img {
+  width: 100%;
+  aspect-ratio: 2/3; 
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.movie-card h3 {
+  margin: 15px 0 5px;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.movie-card p {
+  color: #aaa;
+  font-size: 0.95rem;
+}
+
+.movie-card .favorite-icon {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 1.2rem;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 6px;
+  border-radius: 50%;
+  color: #fdd;
+  transition: transform 0.2s ease;
+}
+
+.movie-card .favorite-icon:hover {
+  transform: scale(1.2);
+  color: var(--accent-color);
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.favorite-btn.active {
+  color: red
+  
+}

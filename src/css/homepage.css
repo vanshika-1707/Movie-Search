@@ -1,0 +1,79 @@
+.home {
+  padding: 1.5rem 2rem;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 100vh;
+}
+
+.search-form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.search-input {
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 280px;
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid var(--accent-color);
+}
+
+
+
+.search-input::placeholder {
+  color: #999;
+}
+
+.search-box {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  background-color: var(--accent-color);
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.search-box:hover {
+  background-color: #0097a7;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1.2rem;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  .movie-grid {
+    gap: 0.5rem;
+    padding: 0.5rem;
+  }
+
+  .movie-card {
+    padding: 0.5rem;
+    border-radius: 8px;
+  }
+
+  .movie-card img {
+    aspect-ratio: 2/3; 
+  }
+}
+
+.movie-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(0, 255, 255, 0.2);
+}
+
+
+
+
